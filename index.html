@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello School | Escola de Inglês em Xinguara</title>
+<meta name="description" content="Hello School, escola de inglês em Xinguara/PA, na Rua Duque de Caxias, 172, Centro. Fale com a escola pelo WhatsApp e tire suas dúvidas sobre as aulas de inglês.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FBF7F0; --papel:#FFFFFF; --tinta:#1C2432; --suave:#5B6472;
+  --marinho:#1A2845; --marinho-esc:#121E36; --vermelho:#E30613; --vermelho-esc:#B8050F;
+  --linha:#EAE0D0; --raio:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.12;letter-spacing:-.01em;color:var(--marinho)}
+.painel h3,.dif h3,.cta-final h2,.diferenciais .sec-head h2{color:#fff}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vermelho)}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--marinho)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:1rem;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-wpp{background:#1FA855;color:#fff;box-shadow:0 10px 24px rgba(31,168,85,.28)}
+.btn-wpp:hover{background:#178A45}
+.btn-vermelho{background:var(--vermelho);color:#fff;box-shadow:0 10px 24px rgba(227,6,19,.26)}
+.btn-vermelho:hover{background:var(--vermelho-esc)}
+.btn-claro{background:#fff;color:var(--marinho);border:2px solid var(--linha)}
+.btn-claro:hover{border-color:var(--vermelho);color:var(--vermelho)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:46px;height:46px;border-radius:12px;flex:none}
+.brand-txt{line-height:1.15;min-width:0}
+.brand-txt strong{font-family:'Archivo',sans-serif;font-weight:900;font-size:1.18rem;letter-spacing:.02em;display:block}
+.brand-txt span{font-size:.72rem;color:var(--suave);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--vermelho)}
+.hd .btn{padding:11px 20px;font-size:.92rem;flex:none}
+.menu-btn{display:none;margin-left:auto;background:#fff;border:2px solid var(--linha);border-radius:999px;padding:9px 18px;font-weight:700;font-family:inherit;cursor:pointer}
+/* hero */
+.hero{padding:64px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:900;margin:16px 0 18px}
+.hero h1 .destaque{color:var(--vermelho)}
+.hero p.lead{font-size:1.14rem;color:var(--suave);max-width:34rem}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}
+.provas{display:flex;flex-wrap:wrap;gap:10px}
+.prova{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.prova i{width:8px;height:8px;border-radius:50%;background:var(--vermelho);flex:none}
+.hero-logo{position:relative}
+.hero-logo .moldura{border-radius:180px 180px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(26,40,69,.25);outline:3px solid rgba(227,6,19,.55);outline-offset:10px;background:var(--marinho)}
+.hero-logo img{width:100%;height:auto}
+/* faixa */
+.faixa{background:var(--marinho);color:#fff;padding:26px 0}
+.faixa .wrap{display:flex;flex-wrap:wrap;gap:14px 44px;justify-content:center;text-align:center;font-family:'Archivo',sans-serif;font-weight:700;font-size:1.02rem}
+.faixa span b{color:#FF8A8A}
+/* secoes */
+section{padding:78px 0}
+.sec-head{max-width:42rem;margin-bottom:42px}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px}
+.sec-head p{color:var(--suave);font-size:1.05rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 28px}
+.card .num{font-family:'Archivo',sans-serif;font-weight:900;font-size:1rem;color:#fff;background:var(--vermelho);width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card:nth-child(2) .num{background:var(--marinho)}
+.card h3{font-size:1.22rem;font-weight:800;margin-bottom:9px}
+.card p{color:var(--suave)}
+/* ingles */
+.ingles{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.ingles-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.painel{border-radius:26px;padding:38px 34px;color:#fff;position:relative;overflow:hidden}
+.painel.azul{background:linear-gradient(150deg,#24365C,var(--marinho-esc))}
+.painel.vermelho{background:linear-gradient(150deg,#F02A35,var(--vermelho-esc))}
+.painel .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+.painel h3{font-size:1.7rem;font-weight:900;margin-bottom:12px}
+.painel p{color:rgba(255,255,255,.88);margin-bottom:22px}
+.painel ul{list-style:none;margin-bottom:28px}
+.painel li{padding:7px 0 7px 30px;position:relative;color:rgba(255,255,255,.94)}
+.painel li::before{content:"";position:absolute;left:0;top:13px;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.65)}
+.painel .btn{background:#fff;color:var(--marinho)}
+.painel.vermelho .btn{color:var(--vermelho-esc)}
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:passo}
+.passo{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 28px}
+.passo .n{font-family:'Archivo',sans-serif;font-weight:900;font-size:2.2rem;color:var(--vermelho);line-height:1;margin-bottom:14px}
+.passo h3{font-size:1.18rem;font-weight:800;margin-bottom:8px}
+.passo p{color:var(--suave)}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:center}
+.sobre-logo .moldura{border-radius:180px 180px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 48px rgba(26,40,69,.2);background:var(--marinho)}
+.sobre-logo img{width:100%;height:auto}
+.checklist{list-style:none;margin:24px 0 30px}
+.checklist li{padding:9px 0 9px 36px;position:relative;font-weight:600}
+.checklist li::before{content:"✓";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--marinho);color:#fff;font-size:.8rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.sobre p{color:var(--suave);font-size:1.05rem}
+/* diferenciais */
+.diferenciais{background:var(--marinho);color:#fff}
+.diferenciais .sec-head h2{color:#fff}
+.diferenciais .sec-head p{color:rgba(255,255,255,.78)}
+.dif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dif{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--raio);padding:30px 28px}
+.dif h3{font-size:1.2rem;font-weight:800;margin-bottom:9px}
+.dif h3 b{color:#FF8A8A}
+.dif p{color:rgba(255,255,255,.8)}
+/* cta final */
+.cta-final{text-align:center}
+.cta-final .caixa{background:linear-gradient(150deg,#24365C,var(--marinho-esc));color:#fff;border-radius:30px;padding:58px 34px}
+.cta-final h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:900;margin-bottom:14px}
+.cta-final p{color:rgba(255,255,255,.85);max-width:36rem;margin:0 auto 30px;font-size:1.08rem}
+/* contato */
+.contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:52px;align-items:start}
+.info-lista{list-style:none;margin-top:26px}
+.info-lista li{padding:14px 0;border-bottom:1px solid var(--linha)}
+.info-lista small{display:block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--vermelho);margin-bottom:3px}
+.info-lista strong{font-size:1.05rem}
+form{background:#fff;border:1px solid var(--linha);border-radius:26px;padding:34px 30px;box-shadow:0 20px 44px rgba(26,40,69,.08)}
+form h3{font-size:1.35rem;font-weight:800;margin-bottom:6px}
+form .sub{color:var(--suave);margin-bottom:24px;font-size:.98rem}
+.campo{margin-bottom:16px}
+.campo label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px}
+.campo input,.campo select,.campo textarea{width:100%;padding:13px 15px;border:2px solid var(--linha);border-radius:14px;font-family:inherit;font-size:1rem;background:var(--creme);color:var(--tinta)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--marinho);background:#fff}
+form .btn{width:100%}
+form .nota{font-size:.86rem;color:var(--suave);text-align:center;margin-top:14px}
+/* footer */
+footer{background:var(--marinho-esc);color:rgba(255,255,255,.82);padding:44px 0 34px}
+.ft{display:flex;flex-wrap:wrap;gap:26px;align-items:center;justify-content:space-between}
+.ft .brand-txt strong{color:#fff}
+.ft .brand-txt span{color:rgba(255,255,255,.65)}
+.ft nav{margin:0}
+.ft nav a:hover{color:#FF8A8A}
+.creditos{margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:.88rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+/* flutuante */
+.wpp-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#1FA855;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 14px 30px rgba(31,168,85,.4);display:inline-flex;gap:9px;align-items:center}
+.wpp-float:hover{background:#178A45}
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visivel{opacity:1;transform:none}
+.reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal-grupo.visivel>*{opacity:1;transform:none}
+.reveal-grupo.visivel>*:nth-child(2){transition-delay:90ms}
+.reveal-grupo.visivel>*:nth-child(3){transition-delay:180ms}
+.reveal-grupo.visivel>*:nth-child(4){transition-delay:270ms}
+.reveal-grupo.visivel>*:nth-child(5){transition-delay:360ms}
+.reveal-grupo.visivel>*:nth-child(6){transition-delay:450ms}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal,.reveal-grupo>*{opacity:1;transform:none;transition:none}
+}
+/* responsivo */
+@media (max-width:920px){
+  nav{display:none}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:40px}
+  .cards3,.passos,.dif-grid,.ingles-grid{grid-template-columns:1fr}
+  section{padding:58px 0}
+  .hero{padding:44px 0 54px}
+  .hero-logo,.sobre-logo{max-width:420px;margin:0 auto;width:100%}
+  nav.aberto{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;padding:18px 22px 24px;gap:16px;border-bottom:1px solid var(--linha)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio" aria-label="Hello School, início">
+      <img src="logo-hello.svg" alt="Logo da Hello School">
+      <span class="brand-txt"><strong>Hello School</strong><span>Escola de inglês em Xinguara</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+    <nav id="nav">
+      <a href="#ingles">Inglês</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">A escola</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-wpp" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Hello%20School%20e%20quero%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Escola de inglês em Xinguara/PA</span>
+        <h1>Diga <span class="destaque">hello</span> para o inglês, aqui em Xinguara.</h1>
+        <p class="lead">A Hello School é a escola de inglês no Centro de Xinguara para você aprender com calma, praticar a conversação e ganhar confiança para falar. Chame no WhatsApp e tire suas dúvidas.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wpp" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Hello%20School%20e%20quero%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="btn btn-claro" href="#ingles">Conhecer a escola</a>
+        </div>
+        <div class="provas">
+          <span class="prova"><i></i>Inglês com foco em conversação</span>
+          <span class="prova"><i></i>No Centro de Xinguara</span>
+          <span class="prova"><i></i>Atendimento pelo WhatsApp</span>
+        </div>
+      </div>
+      <div class="hero-logo reveal">
+        <div class="moldura"><img src="logo-hello.svg" alt="Logo oficial da Hello School"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa">
+    <div class="wrap">
+      <span>Inglês para <b>conversar</b></span>
+      <span>Escola no <b>Centro de Xinguara</b></span>
+      <span>Dúvidas pelo <b>WhatsApp</b></span>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Você se reconhece?</span>
+        <h2>Aprender inglês não precisa ser um peso</h2>
+        <p>Muita gente trava antes mesmo de começar. Se alguma destas situações parece familiar, a Hello School pode ser o seu próximo passo.</p>
+      </div>
+      <div class="cards3 reveal-grupo">
+        <article class="card">
+          <div class="num">1</div>
+          <h3>Você entende, mas não fala</h3>
+          <p>Na hora de conversar, as palavras somem. Praticar a fala com frequência é o que transforma o que você já sabe em conversa de verdade.</p>
+        </article>
+        <article class="card">
+          <div class="num">2</div>
+          <h3>Você já tentou sozinho</h3>
+          <p>Aplicativo, vídeo e apostila ajudam, mas sem acompanhamento é fácil perder o ritmo. Estudar em uma escola mantém você no caminho.</p>
+        </article>
+        <article class="card">
+          <div class="num">3</div>
+          <h3>Você quer começar do zero</h3>
+          <p>Nunca estudou inglês ou parou há anos? Sem problema. O primeiro passo é conversar com a escola e entender por onde começar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ingles" id="ingles">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">O inglês na Hello School</span>
+        <h2>Inglês para usar na vida real</h2>
+        <p>O objetivo é simples: você se comunicar em inglês com cada vez mais naturalidade, no seu ritmo.</p>
+      </div>
+      <div class="ingles-grid reveal-grupo">
+        <article class="painel azul">
+          <span class="tag">Conversação</span>
+          <h3>Falar desde o começo</h3>
+          <p>Aprender inglês é também aprender a se expressar. A prática da conversação ajuda você a perder a vergonha e a pensar direto no idioma.</p>
+          <ul>
+            <li>Prática de fala nas aulas</li>
+            <li>Vocabulário do dia a dia</li>
+            <li>Confiança para se comunicar</li>
+          </ul>
+          <a class="btn" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs%20da%20Hello%20School." target="_blank" rel="noopener">Perguntar pelo WhatsApp</a>
+        </article>
+        <article class="painel vermelho">
+          <span class="tag">Para você</span>
+          <h3>Comece de onde você está</h3>
+          <p>Seja para o trabalho, para viajar, para estudar ou para realizar um sonho antigo, o inglês abre portas. Conte para a escola o seu objetivo.</p>
+          <ul>
+            <li>Inglês para o trabalho e para viagens</li>
+            <li>Inglês para estudos e oportunidades</li>
+            <li>Atendimento direto pelo WhatsApp</li>
+          </ul>
+          <a class="btn" href="#contato">Preencher o formulário</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Três passos para começar</h2>
+        <p>Sem complicação: você chama, conversa e decide com calma.</p>
+      </div>
+      <div class="passos reveal-grupo">
+        <article class="passo">
+          <div class="n">1</div>
+          <h3>Chame no WhatsApp</h3>
+          <p>Toque em qualquer botão desta página ou preencha o formulário. Sua mensagem já chega organizada para a escola.</p>
+        </article>
+        <article class="passo">
+          <div class="n">2</div>
+          <h3>Conte o seu objetivo</h3>
+          <p>Diga para quem é o inglês e o que você procura. A escola responde suas dúvidas e explica como funcionam as aulas.</p>
+        </article>
+        <article class="passo">
+          <div class="n">3</div>
+          <h3>Comece a aprender</h3>
+          <p>Com tudo esclarecido, você combina os próximos passos com a escola e começa a sua jornada no inglês.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" style="padding-top:0">
+    <div class="wrap sobre-grid">
+      <div class="sobre-logo reveal">
+        <div class="moldura"><img src="logo-hello.svg" alt="Logo oficial da Hello School"></div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">A escola</span>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px">Hello School, no coração de Xinguara</h2>
+        <p>A Hello School é uma escola de inglês localizada no Centro de Xinguara, na Rua Duque de Caxias. Um lugar para aprender o idioma com acompanhamento e prática, perto de você.</p>
+        <ul class="checklist">
+          <li>Escola de inglês em Xinguara/PA</li>
+          <li>Rua Duque de Caxias, 172, Centro</li>
+          <li>Instagram @helloschool__</li>
+          <li>WhatsApp (94) 99259-7223</li>
+        </ul>
+        <a class="btn btn-vermelho" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20a%20Hello%20School." target="_blank" rel="noopener">Conhecer pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="diferenciais">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" style="color:#FF8A8A">Por que a Hello School</span>
+        <h2>Perto de você, do seu jeito</h2>
+        <p>Aprender um idioma novo fica mais leve quando a escola está por perto e o atendimento é direto.</p>
+      </div>
+      <div class="dif-grid reveal-grupo">
+        <article class="dif">
+          <h3>No <b>Centro</b> de Xinguara</h3>
+          <p>Na Rua Duque de Caxias, 172, uma localização fácil de encontrar para quem mora e trabalha na cidade.</p>
+        </article>
+        <article class="dif">
+          <h3>Foco em <b>conversação</b></h3>
+          <p>Inglês para falar de verdade, com prática e confiança, e não só para decorar regras.</p>
+        </article>
+        <article class="dif">
+          <h3>Atendimento <b>direto</b></h3>
+          <p>Você fala com a escola pelo WhatsApp, tira suas dúvidas e combina tudo sem burocracia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <div class="caixa reveal">
+        <h2>Pronto para dizer hello?</h2>
+        <p>Chame a Hello School no WhatsApp, conte o seu objetivo com o inglês e tire todas as suas dúvidas. Sem compromisso.</p>
+        <a class="btn btn-wpp" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Hello%20School%20e%20quero%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" style="padding-top:0">
+    <div class="wrap contato-grid">
+      <div class="reveal">
+        <span class="eyebrow">Contato</span>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin:14px 0 12px">Fale com a Hello School</h2>
+        <p style="color:var(--suave);font-size:1.05rem">Preencha o formulário ao lado e a sua mensagem chega pronta no WhatsApp da escola, com tudo organizado. Se preferir, chame direto pelos contatos abaixo.</p>
+        <ul class="info-lista">
+          <li><small>WhatsApp</small><strong><a href="https://wa.me/5594992597223" target="_blank" rel="noopener">(94) 99259-7223</a></strong></li>
+          <li><small>Endereço</small><strong>Rua Duque de Caxias, 172, Centro, Xinguara/PA</strong></li>
+          <li><small>Instagram</small><strong>@helloschool__</strong></li>
+        </ul>
+      </div>
+      <form id="formInteresse" class="reveal">
+        <h3>Quero saber mais</h3>
+        <p class="sub">Conte um pouco sobre você. Ao enviar, abrimos o WhatsApp da escola com a mensagem pronta.</p>
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Como podemos te chamar?" autocomplete="name">
+        </div>
+        <div class="campo">
+          <label for="paraQuem">O inglês é para quem?</label>
+          <select id="paraQuem" name="paraQuem">
+            <option value="para mim">Para mim</option>
+            <option value="para meu filho ou minha filha">Para meu filho ou minha filha</option>
+            <option value="para outra pessoa">Para outra pessoa</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="formato">Formato de aula que você prefere</label>
+          <select id="formato" name="formato">
+            <option value="ainda não sei, quero entender as opções">Ainda não sei, quero entender as opções</option>
+            <option value="presencial">Presencial</option>
+            <option value="online">Online</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="mensagem">Sua mensagem (opcional)</label>
+          <textarea id="mensagem" name="mensagem" rows="3" placeholder="Ex.: Quero aprender inglês para o trabalho e nunca estudei antes."></textarea>
+        </div>
+        <button class="btn btn-wpp" type="submit">Enviar pelo WhatsApp</button>
+        <p class="nota">Você confere a mensagem antes de enviar. Sem compromisso.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <a class="brand" href="#inicio" aria-label="Hello School, voltar ao início">
+        <img src="logo-hello.svg" alt="Logo da Hello School">
+        <span class="brand-txt"><strong>Hello School</strong><span>Escola de inglês em Xinguara</span></span>
+      </a>
+      <nav>
+        <a href="#ingles">Inglês</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#sobre">A escola</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-wpp" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Hello%20School%20e%20quero%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+    <div class="creditos">
+      <span>Hello School · Rua Duque de Caxias, 172, Centro, Xinguara/PA</span>
+      <span>Site por Lume Sites</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wpp-float" href="https://wa.me/5594992597223?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Hello%20School%20e%20quero%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs." target="_blank" rel="noopener" aria-label="Conversar com a Hello School no WhatsApp">WhatsApp</a>
+
+<script>
+// menu mobile
+var menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',function(){nav.classList.toggle('aberto');});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('aberto');}});
+// formulario de interesse -> WhatsApp organizado
+document.getElementById('formInteresse').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var paraQuem=document.getElementById('paraQuem').value;
+  var formato=document.getElementById('formato').value;
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var linhas=['Olá! Vim pelo site da Hello School e quero saber mais sobre as aulas de inglês.'];
+  if(nome){linhas.push('Meu nome é '+nome+'.');}
+  linhas.push('O inglês é '+paraQuem+'.');
+  linhas.push('Formato que prefiro: '+formato+'.');
+  if(mensagem){linhas.push('Mensagem: '+mensagem);}
+  var url='https://wa.me/5594992597223?text='+encodeURIComponent(linhas.join('\n'));
+  window.open(url,'_blank');
+});
+// animacoes de scroll (modelo Lume Sites, sem CDN)
+(function(){
+  var els=document.querySelectorAll('.reveal,.reveal-grupo');
+  function mostrarTudo(){els.forEach(function(el){el.classList.add('visivel');});}
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){mostrarTudo();return;}
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target);}
+    });
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){io.observe(el);});
+  setTimeout(mostrarTudo,3500);
+})();
+</script>
+</body>
+</html>
